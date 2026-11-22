@@ -129,4 +129,80 @@ list2 = ["Bird", 28, True]
 for index, element in enumerate(list2): # in loops (enumerate)
     print(index, element)
 
-list3 = [5, 4, 9, 3, 0, 7, 8] # min heap, max heap
+# ======= string =======
+print("First line \nSecond Line") # \n newline
+print("Name:\tAlice") # \t tab
+print("Helloo\b") # \b backspace
+
+print("C:\\Users\\Name") # type a backslash
+print('It\'s') # type a single quote
+print("\"Hi\"") # type a double quote
+
+print(r"Raw String: C:\new_folder\test.txt") # r b4 string ignores all backslashes
+
+# slicing
+print("sentence"[2:8])
+print("sentence"[2:11:3])
+print("sentence"[-4:])
+print("sentence"[-2:-6:-1])
+
+# formatting
+apple = 20
+price = 50
+print(f"There are {apple} apples; {price} baht each")
+
+# conditional
+if "LoC" not in "Leagues of Code":
+    print("A")
+else: print("B")
+
+# string manipulation
+print("HellO wOrLd".upper())
+print("HellO wOrLd".lower())
+
+s = "LOC"
+print("_".join(s))
+s = "abacbc"
+print(s.find("b"))
+s = "hello World"
+print(s.replace("l", "1"))
+
+# isdigit
+s = "34"
+print(s.isdigit())
+
+# ======= containers =======
+# dictionary
+{'key': 'value'}
+price = {
+    "banana": 59,
+    "blueberry": 79,
+    "cherry": 99,
+    "tomato": 49
+}
+print(price)
+print(price["banana"])
+print(price.get("watermelon", "price not found"))
+
+price.pop("blueberry")
+price.popitem()
+print(price)
+
+# fromkeys
+keys = ['a', 'b', 'c']
+alphabet = dict.fromkeys(keys, None)
+print(alphabet)
+
+# sets
+animals = {"dog", "cat", "duck"}
+animals.add("frog")
+animals.update(["fox", "bird"])
+animals.remove("duck")
+print(animals)
+
+# set operations
+A = {1, 2, 3}
+B = {2, 3, 4}
+print(A | B)
+print(A & B)
+print(A - B)

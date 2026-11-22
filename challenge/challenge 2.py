@@ -10,4 +10,4 @@ elif hr <= 10:
         (20 * (hr - 7))}")
 else:
     print(f"Parking fee: {1000*(hr//24 + \
-        (1 if hr % 24 > 0 else 0))}")   
+        (1 if hr % 24 > 0 else 0))}")
