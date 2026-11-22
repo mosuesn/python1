@@ -93,3 +93,40 @@ for num in range(5):
     for current_number in range(1, num):
         print(current_number)
     print('--End of Loop--')
+
+# ======= list =======
+fruits = ["apple", "banana", "orange"] # in
+print("apple" in fruits)
+
+hero = [4, 2, 6, 1, 8, 8, 3, 2] # list indexing
+print(hero[1:6:2])
+
+greeting = "Hello my friend".split("l") # splitting
+print(greeting)
+
+print([5]*10)
+
+items = ["mangosteen", 3, False].append(6.7) # appending
+print(items)
+
+unsorted = [5, 7, 9, 1, 3, 2] # sorting ints
+unsorted.sort()
+unsorted.sort(reverse=True)
+print(unsorted)
+
+unsorted_str = ['A', 'a', '3', 'aA'] # sorting string ASCII code
+unsorted_str.sort()
+print(unsorted_str)
+
+a = [1, 2, 3] # copying
+b = a.copy()
+print(b)
+
+list1 = ['a', 'b', 'c'] # removing brackets
+print(*list1)
+
+list2 = ["Bird", 28, True]
+for index, element in enumerate(list2): # in loops (enumerate)
+    print(index, element)
+
+list3 = [5, 4, 9, 3, 0, 7, 8] # min heap, max heap
