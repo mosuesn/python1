@@ -24,30 +24,10 @@ def load_frames(path):
                 frames.append(temp_frame)
             temp_frame = []
         else:
-            temp_frame.append(line.strip())
+            temp_frame.append(line)
 
     if temp_frame:
         frames.append(temp_frame)
-
-    for i in range(len(frames)):
-        width = 0
-        for row in frames[i]:
-            if len(row) > width:
-                width = len(row)
-
-        new_frame = []
-        for row in frames[i]:
-            fixed = ""
-            for ch in row:
-                if ch in "0123456789":
-                    fixed += ch
-                else:
-                    fixed += "0"
-            while len(fixed) < width:
-                fixed += "0"
-            new_frame.append(fixed)
-
-        frames[i] = new_frame
 
     return frames
 
